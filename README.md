@@ -1,40 +1,139 @@
 # Alinha – Clínica de Quiropraxia
 
-Aplicação web de agendamento feita com React + Vite + React Router.
+## Sobre o projeto
 
-## Como rodar no VS Code
-1. Instale o Node.js (versão 18 ou superior): https://nodejs.org
-2. Abra a pasta `alinha` no VS Code (Arquivo > Abrir Pasta).
-3. Abra o terminal (Ctrl + ') e rode:
+O **Alinha** é uma aplicação web desenvolvida para uma clínica de quiropraxia, com o objetivo de facilitar o agendamento e o gerenciamento de consultas.
+
+O sistema permite que pacientes realizem agendamentos online e consultem suas consultas, enquanto administradores possuem acesso a uma área de gerenciamento.
+
+## Objetivo
+
+Desenvolver uma aplicação web que facilite a organização dos atendimentos de uma clínica, proporcionando praticidade aos pacientes e melhor controle administrativo.
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript (ES6+)
+- Vite
+- React Router
+- CSS
+- Git e GitHub
+
+## Funcionalidades
+
+- Página inicial da clínica.
+- Login de pacientes e administradores.
+- Agendamento de consultas.
+- Visualização de consultas agendadas.
+- Painel administrativo.
+- Listagem e gerenciamento de consultas.
+- Navegação entre páginas utilizando React Router.
+
+## Como executar o projeto
+
+### Pré-requisitos
+
+- Node.js versão 18 ou superior.
+- Git instalado.
+- Visual Studio Code.
+
+### Instalação
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/igorbergas/Alinha.git
 ```
+
+2. Entre na pasta do projeto:
+
+```bash
+cd Alinha
+```
+
+3. Instale as dependências:
+
+```bash
 npm install
+```
+
+4. Execute a aplicação:
+
+```bash
 npm run dev
 ```
-4. Acesse o endereço mostrado (normalmente http://localhost:5173).
+
+5. Acesse o endereço indicado no terminal, normalmente:
+
+```text
+http://localhost:5173
+```
 
 ## Contas de teste
-- Paciente: ana@email.com / 123
-- Administrador: admin@alinha.com / admin123
 
-## Estrutura
-```
-src/
-  components/  Header, Logo, ListaConsultas
-  pages/       Home, Login, Agendar, Minhas, Admin
-  data/        pacientes.js, consultas.js
-  App.jsx      estado global e rotas
+| Tipo de usuário | E-mail | Senha |
+|---|---|---|
+| Paciente | ana@email.com | 123 |
+| Administrador | admin@alinha.com | admin123 |
+
+*As contas acima são destinadas exclusivamente a testes e demonstrações.*
+
+## Estrutura do projeto
+
+```text
+alinha/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Logo.jsx
+│   │   ├── Icons.jsx
+│   │   └── ListaConsultas.jsx
+│   ├── data/
+│   │   ├── pacientes.js
+│   │   └── consultas.js
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Agendar.jsx
+│   │   ├── Minhas.jsx
+│   │   └── Admin.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
 ```
 
-## Subir no GitHub
-```
-git init
-git add .
-git commit -m "feat: projeto inicial Alinha"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/alinha.git
-git push -u origin main
-```
-Cada integrante deve clonar o repositório e fazer seus próprios commits (use branches: `git checkout -b feature/nome`).
+## Conceitos de programação aplicados
 
-## Conceitos aplicados
-useState, useEffect, componentes, props, React Router, map(), filter(), find(), eventos, condicionais, ES6+.
+- Componentização com React.
+- Estados com useState.
+- Efeitos com useEffect.
+- Passagem de propriedades (props).
+- Navegação com React Router.
+- Manipulação de arrays com map(), filter() e find().
+- Eventos e renderização condicional.
+- JavaScript moderno (ES6+).
+
+## Versionamento com Git e GitHub
+
+O projeto utiliza Git e GitHub para controle de versão e organização do desenvolvimento.
+
+Foram utilizados:
+
+- Commits para registrar alterações.
+- Branches para separar etapas de desenvolvimento.
+- Pull Requests para propor alterações na branch principal.
+
+Repositório: https://github.com/igorbergas/Alinha
+
+## Publicação
+
+Link da aplicação: **Aguardando publicação.**
+
+## Projeto acadêmico
+
+Projeto desenvolvido como atividade final do curso de Desenvolvimento de Sistemas do SENAI.
